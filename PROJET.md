@@ -57,6 +57,7 @@ Les dossiers **`tmp/`** et **`output/`** servent aux **outils** (par exemple gé
 | **C’est quoi ?** | Un portfolio web + dépôt Git qui regroupe le site, des essais techniques et des outils BTS. |
 | **Pour qui ?** | Recruteurs, entreprises en alternance, jury / professeurs BTS. |
 | **Qu’est-ce qui compte le plus ?** | Les pages HTML à la racine : elles constituent le **portfolio de référence**. |
+| **Lien à partager** | **[github.com/obraoll/Portfolio](https://github.com/obraoll/Portfolio)** |
 | **Où sont les détails pratiques ?** | Dans **[README.md](README.md)** (lancement local, déploiement, dépendances Next.js, script Excel). |
 
 ---
