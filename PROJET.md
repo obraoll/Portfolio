@@ -2,6 +2,8 @@
 
 Ce document décrit **ce qu’est le projet**, **à qui il s’adresse** et **comment les différentes parties du dépôt s’articulent**. Pour les commandes, la structure des dossiers et la configuration (serveur local, GitHub Pages, Formspree), voir le fichier **[README.md](README.md)**.
 
+**Lien officiel du portfolio :** [https://github.com/obraoll/Portfolio](https://github.com/obraoll/Portfolio)
+
 ---
 
 ## 1. Objectif

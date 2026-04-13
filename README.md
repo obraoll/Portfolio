@@ -2,6 +2,8 @@
 
 Site vitrine personnel pour une recherche d’**alternance** (3 jours entreprise / 2 jours école), dans le cadre d’un **BTS SIO option SLAM**. Le dépôt regroupe le **portfolio statique principal** (HTML/CSS), des **variantes expérimentales**, des **scripts outils** (génération de documents BTS) et les **livrables** associés.
 
+**Lien portfolio (dépôt public) :** [https://github.com/obraoll/Portfolio](https://github.com/obraoll/Portfolio)
+
 ---
 
 ## Sommaire
@@ -151,7 +153,7 @@ Le dépôt est prévu pour être servi comme site statique (branche `main` / `gh
 
 1. Pousser le contenu du **portfolio principal** (fichiers HTML/CSS/JS à la racine).
 2. Dans **Settings → Pages**, choisir la source (branche + dossier).
-3. Mettre à jour l’URL dans le **tableau de synthèse** et partout où vous citez le portfolio si l’URL finale diffère (ex. `https://<user>.github.io/<repo>/`).
+3. Si vous publiez aussi une **GitHub Pages** (`https://<user>.github.io/<repo>/`), ajoutez-la sur le site ou dans le tableau de synthèse en complément du dépôt [obraoll/Portfolio](https://github.com/obraoll/Portfolio).
 
 ---
 
@@ -180,7 +182,8 @@ Remplacez `YOUR_FORM_ID` par l’identifiant fourni après création d’un form
 ## Auteur & liens
 
 - **Portfolio (usage public) :** MALEKA Dawn-smith  
-- **GitHub :** [github.com/obraoll](https://github.com/obraoll)  
+- **Dépôt GitHub du portfolio :** [github.com/obraoll/Portfolio](https://github.com/obraoll/Portfolio)  
+- **Profil GitHub :** [github.com/obraoll](https://github.com/obraoll)  
 - **Email (site) :** indiqué sur les pages `a-propos` et `contact`
 
 ---

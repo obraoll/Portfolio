@@ -27,10 +27,7 @@ def main() -> None:
     ws["F3"] = "N° candidat : (à compléter — numéro attribué par l'établissement)"
     # A4 centre : identique au modèle INSTA (formations.html)
     ws["A4"] = "Centre de formation : INSTA PARIS - Paris (0755931P)"
-    ws["A5"] = (
-        "Adresse URL du portfolio : https://obraoll.github.io/Portfolio/ "
-        "(à vérifier après déploiement GitHub Pages — sinon remplacer par l’URL définitive)"
-    )
+    ws["A5"] = "Adresse URL du portfolio : https://github.com/obraoll/Portfolio"
 
     # --- Réalisations 1re année : e-commerce + portfolio (colonnes C–H = référentiel, conservées) ---
     ws["A9"] = (
