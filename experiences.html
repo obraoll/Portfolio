@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expériences | MALEKA Dawn-smith</title>
+<meta name="description" content="Expériences professionnelles de MALEKA Dawn-smith — Développeur web (UGOP), Chargé de communication (GROUP SLANDAY).">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu</a>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">MD</div>
+    MALEKA Dawn-smith
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="experiences.html" class="active">Expériences</a></li>
+    <li><a href="a-propos.html">À propos</a></li>
+    <li><a href="formations.html">Formations</a></li>
+    <li><a href="veille-technologique.html">Veille</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="projets.html" class="nav-btn-ghost">Voir les projets</a>
+    <a href="contact.html" class="nav-btn-primary">✦ Me contacter</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <h1>Expériences <span class="blue">Professionnelles</span></h1>
+  <p class="hero-sub">Développement web et communication — mon parcours en entreprise.</p>
+</section>
+
+<section class="process-section" id="main">
+  <div class="section-wrap">
+    <div class="work-header reveal">
+      <span class="section-eyebrow">Parcours</span>
+      <h2 class="section-title">Expériences <span class="blue">pro.</span></h2>
+    </div>
+    <div class="steps-list">
+      <div class="step-item reveal d1">
+        <div class="step-top"><div class="step-num-badge">01</div><h3>Designer UI/UX & Monteur vidéo — KLARK</h3></div>
+        <p>5 Rue de la Galmy, 77700 Chessy, France | Janvier 2026 - Mars 2026. Design du dashboard SaaS : wireframes, maquettes haute fidélité (Figma). Création de vidéos motion design pour présentation produit. Audit UX/UI global du site et de l'application avec optimisation du parcours utilisateur.</p>
+        <p style="margin-top:12px"><strong style="font-size:0.8rem;color:var(--muted)">Compétences :</strong> <span class="work-tag">UI/UX Design</span> <span class="work-tag">Product Design</span> <span class="work-tag">Figma</span> <span class="work-tag">Motion Design</span> <span class="work-tag">Audit UX</span></p>
+      </div>
+      <div class="step-item reveal d2">
+        <div class="step-top"><div class="step-num-badge">02</div><h3>Développeur web — Association UGOP</h3></div>
+        <p>14 Rue Édouard Robert, 75012 Paris | Avril 2025 - Juin 2025. Optimisation du design responsive (ordinateur, tablette, mobile). Amélioration du référencement naturel (SEO) et des performances du site (temps de chargement, lisibilité, accessibilité). Collaboration avec l'équipe de communication pour la validation des maquettes et la mise en ligne finale.</p>
+        <p style="margin-top:12px"><strong style="font-size:0.8rem;color:var(--muted)">Compétences :</strong> <span class="work-tag">Readymag</span> <span class="work-tag">UX/UI Design</span> <span class="work-tag">SEO</span> <span class="work-tag">Responsive Design</span> <span class="work-tag">Optimisation web</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <div class="footer-logo">MD</div>
+    <span class="footer-brand">MALEKA Dawn-smith</span>
+  </div>
+  <ul class="footer-links">
+    <li><a href="https://github.com/obraoll" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    <li><a href="mailto:smithdawnmaleka@gmail.com">Email</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© <span id="year"></span> MALEKA Dawn-smith. Tous droits réservés.</div>
+</footer>
+
+<script>
+  (function() {
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+    var t = document.getElementById('navToggle');
+    var n = document.getElementById('nav');
+    if (t && n) t.addEventListener('click', function() { n.classList.toggle('nav-open'); });
+    var els = document.querySelectorAll('.reveal');
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    els.forEach(function(el) { obs.observe(el); });
+  })();
+</script>
+</body>
+</html>

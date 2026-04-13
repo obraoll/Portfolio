@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | MALEKA Dawn-smith</title>
+<meta name="description" content="Contactez MALEKA Dawn-smith — Développeur Web en recherche d'alternance (3j entreprise / 2j école). Formulaire et coordonnées.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu</a>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">MD</div>
+    MALEKA Dawn-smith
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="experiences.html">Expériences</a></li>
+    <li><a href="a-propos.html">À propos</a></li>
+    <li><a href="formations.html">Formations</a></li>
+    <li><a href="veille-technologique.html">Veille</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="projets.html" class="nav-btn-ghost">Voir les projets</a>
+    <a href="contact.html" class="nav-btn-primary">✦ Me contacter</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <h1>Me <span class="blue">Contacter</span></h1>
+  <p class="hero-sub">À la recherche d'une alternance (3 jours entreprise / 2 jours école). Réponse sous 24h.</p>
+</section>
+
+<section class="features" id="main">
+  <div class="section-wrap">
+    <div class="contact-grid reveal">
+      <div class="content-card" style="padding:32px">
+        <h3 style="margin-bottom:24px">Envoyez-moi un message</h3>
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-block">
+            <label for="contactName">Nom</label>
+            <input type="text" id="contactName" name="name" required placeholder="Votre nom" autocomplete="name">
+          </div>
+          <div class="form-block">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="email" required placeholder="votre.email@exemple.com" autocomplete="email">
+          </div>
+          <div class="form-block">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" required placeholder="Votre message"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Envoyer le message</button>
+          <div id="formAlert" class="alert" role="alert"></div>
+        </form>
+      </div>
+      <div>
+        <div class="content-card" style="padding:28px">
+          <h3 style="margin-bottom:20px">Informations de contact</h3>
+          <div class="contact-info-item">
+            <div class="icon">✉</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:smithdawnmaleka@gmail.com">smithdawnmaleka@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">📞</div>
+            <div>
+              <h4>Téléphone</h4>
+              <a href="tel:0626426565">06 26 42 65 65</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">📍</div>
+            <div>
+              <h4>Localisation</h4>
+              <p style="margin:0">Saint-Cyr-l'École (78210)<br>Île-de-France</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">💼</div>
+            <div>
+              <h4>Statut</h4>
+              <p style="margin:0">À la recherche d'une alternance</p>
+            </div>
+          </div>
+          <div style="margin-top:20px">
+            <h4 style="font-size:0.9rem;margin-bottom:10px">Réseaux</h4>
+            <a href="https://github.com/obraoll" target="_blank" rel="noopener noreferrer" style="margin-right:12px;color:var(--muted);text-decoration:none">GitHub</a>
+            <a href="mailto:smithdawnmaleka@gmail.com" style="color:var(--muted);text-decoration:none">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <div class="footer-logo">MD</div>
+    <span class="footer-brand">MALEKA Dawn-smith</span>
+  </div>
+  <ul class="footer-links">
+    <li><a href="https://github.com/obraoll" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    <li><a href="mailto:smithdawnmaleka@gmail.com">Email</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© <span id="year"></span> MALEKA Dawn-smith. Tous droits réservés.</div>
+</footer>
+
+<script>
+  (function() {
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+    var t = document.getElementById('navToggle');
+    var n = document.getElementById('nav');
+    if (t && n) t.addEventListener('click', function() { n.classList.toggle('nav-open'); });
+    var els = document.querySelectorAll('.reveal');
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    els.forEach(function(el) { obs.observe(el); });
+    var form = document.getElementById('contactForm');
+    var alertEl = document.getElementById('formAlert');
+    if (form && alertEl) form.addEventListener('submit', function(ev) {
+      ev.preventDefault();
+      var data = new FormData(form);
+      fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+        .then(function(r) {
+          alertEl.style.display = 'block';
+          if (r.ok) { alertEl.className = 'alert alert-success'; alertEl.textContent = 'Message envoyé. Merci !'; form.reset(); }
+          else { alertEl.className = 'alert alert-danger'; alertEl.textContent = 'Une erreur est survenue. Réessayez ou envoyez un email directement.'; }
+        })
+        .catch(function() {
+          alertEl.style.display = 'block';
+          alertEl.className = 'alert alert-danger';
+          alertEl.textContent = 'Erreur réseau. Vous pouvez m\'écrire à smithdawnmaleka@gmail.com';
+        });
+    });
+  })();
+</script>
+</body>
+</html>

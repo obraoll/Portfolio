@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dawn‑Smith Obraoll — Portfolio BTS SIO SLAM</title>
+  <meta name="description" content="Portfolio de Dawn‑Smith Obraoll Nzonzolhot Maleka, Développeur Web & Étudiant en BTS SIO (SLAM). Projets, compétences, parcours et contact.">
+  <meta name="theme-color" content="#7C3AED">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%237C3AED'/><text x='50' y='60' font-size='60' text-anchor='middle' fill='white'>D</text></svg>">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dawn-Smith Obraoll Nzonzolhot Maleka",
+    "jobTitle": "Développeur Web & Étudiant en BTS SIO (SLAM)",
+    "address": {"@type":"PostalAddress","addressLocality":"Saint-Cyr-l’École","addressRegion":"Île-de-France","addressCountry":"FR"},
+    "url": "",
+    "sameAs": ["https://github.com/obraoll"]
+  }
+  </script>
+</head>
+<body>
+  <header class="apple-nav">
+    <div class="nav-container">
+      <a href="#home" class="apple-logo">Obraoll</a>
+      <nav class="nav-links" id="nav">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#skills">Compétences</a>
+        <a href="#timeline">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="menu-toggle" class="nav-icon" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="apple-hero">
+      <canvas id="three-canvas"></canvas>
+      <div id="particles-js"></div>
+      <div class="hero-content">
+        <h1 class="hero-title" data-aos="fade-up">Dawn‑Smith Obraoll</h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Développeur Web & Étudiant en BTS SIO (SLAM)</p>
+        <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+          <span id="typed-text"></span>
+        </p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+          <a href="#projects" class="apple-btn primary">Découvrir mes projets</a>
+          <a href="#contact" class="apple-btn secondary">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="apple-section">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">À propos</h2>
+          <p class="section-subtitle">Étudiant passionné par le développement et l'innovation.</p>
+        </div>
+        <div class="about-content">
+          <div class="about-text" data-aos="fade-up" data-aos-delay="200">
+            <p>Étudiant en BTS SIO option SLAM à l'INSTA, je me spécialise dans le développement web, la data science et le design UX/UI. J'aime créer des projets qui allient rigueur technique et esthétique moderne.</p>
+            <p>Curieux, méthodique et créatif, je progresse constamment par la pratique et la collaboration sur des projets innovants.</p>
+            <div class="apple-actions">
+              <a id="cv-link" class="apple-btn primary" href="#" download>Télécharger mon CV</a>
+              <a href="#contact" class="apple-link">En savoir plus</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="apple-section">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Parcours</h2>
+          <p class="section-subtitle">Formation et expériences professionnelles.</p>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline-item">
+            <h3>BTS SIO (SLAM)</h3>
+            <p class="timeline-org">INSTA, Paris</p>
+            <p class="timeline-date">2024 – en cours</p>
+            <a href="#skills" class="apple-link">Voir les compétences</a>
+          </div>
+          <div class="timeline-item">
+            <h3>Licence 2 Data Science</h3>
+            <p class="timeline-org">ECES</p>
+            <p class="timeline-date">2022 – 2024</p>
+            <a href="#projects" class="apple-link">Projets data</a>
+          </div>
+          <div class="timeline-item">
+            <h3>Développeur Web</h3>
+            <p class="timeline-org">Association UGOP</p>
+            <p class="timeline-date">Avril – Juin 2025</p>
+            <a href="#projects" class="apple-link">Voir le projet</a>
+          </div>
+          <div class="timeline-item">
+            <h3>Chargé de Communication</h3>
+            <p class="timeline-org">Group SLANDAV</p>
+            <p class="timeline-date">2022 – 2024</p>
+            <a href="#contact" class="apple-link">En savoir plus</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="apple-section">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Projets</h2>
+          <p class="section-subtitle">Découvrez mes réalisations techniques et créatives.</p>
+        </div>
+        <div id="projects-grid" class="apple-grid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="apple-section">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Compétences</h2>
+          <p class="section-subtitle">Technologies et outils que je maîtrise.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Frontend Moderne</h3>
+            <p>React, Vue.js, TypeScript, Next.js, Tailwind CSS</p>
+            <div class="tech-badges">
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Vue.js</span>
+              <span class="tech-badge">TypeScript</span>
+            </div>
+            <a href="#projects" class="apple-link">Voir les projets</a>
+          </div>
+          <div class="skill-category">
+            <h3>Backend & API</h3>
+            <p>Node.js, Python, FastAPI, GraphQL, MongoDB</p>
+            <div class="tech-badges">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">GraphQL</span>
+            </div>
+            <a href="#projects" class="apple-link">Voir les créations</a>
+          </div>
+          <div class="skill-category">
+            <h3>Mobile & Desktop</h3>
+            <p>React Native, Flutter, Electron, PWA</p>
+            <div class="tech-badges">
+              <span class="tech-badge">React Native</span>
+              <span class="tech-badge">Flutter</span>
+              <span class="tech-badge">PWA</span>
+            </div>
+            <a href="#projects" class="apple-link">Découvrir</a>
+          </div>
+          <div class="skill-category">
+            <h3>DevOps & Cloud</h3>
+            <p>Docker, AWS, Vercel, GitHub Actions, Firebase</p>
+            <div class="tech-badges">
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">AWS</span>
+              <span class="tech-badge">Firebase</span>
+            </div>
+            <a href="#contact" class="apple-link">En savoir plus</a>
+          </div>
+          <div class="skill-category">
+            <h3>AI & Data Science</h3>
+            <p>Machine Learning, TensorFlow, Pandas, Jupyter</p>
+            <div class="tech-badges">
+              <span class="tech-badge">ML</span>
+              <span class="tech-badge">TensorFlow</span>
+              <span class="tech-badge">Pandas</span>
+            </div>
+            <a href="#projects" class="apple-link">Explorer</a>
+          </div>
+          <div class="skill-category">
+            <h3>Design & Animation</h3>
+            <p>Figma, Framer Motion, GSAP, Three.js, Blender</p>
+            <div class="tech-badges">
+              <span class="tech-badge">Figma</span>
+              <span class="tech-badge">Three.js</span>
+              <span class="tech-badge">GSAP</span>
+            </div>
+            <a href="#contact" class="apple-link">Créations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="apple-section">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Discutons de votre prochain projet.</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Parlons ensemble</h3>
+            <p>Étudiant passionné, je suis disponible pour des projets web, des collaborations ou simplement échanger sur la tech.</p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <h4>Email</h4>
+                <a id="mailto-fallback" class="apple-link" href="#">Envoyer un message</a>
+              </div>
+              <div class="contact-method">
+                <h4>GitHub</h4>
+                <a href="https://github.com/obraoll" target="_blank" rel="noreferrer" class="apple-link">Voir mes projets</a>
+              </div>
+              <div class="contact-method">
+                <h4>LinkedIn</h4>
+                <a id="linkedin" href="#" target="_blank" rel="noreferrer" class="apple-link">Se connecter</a>
+              </div>
+            </div>
+            <p class="location">📍 Saint-Cyr-l'École, Île-de-France</p>
+          </div>
+          <form id="contact-form" class="apple-form">
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Nom" required class="apple-input">
+              <input type="email" name="email" placeholder="Email" required class="apple-input">
+            </div>
+            <input type="text" name="subject" placeholder="Sujet" required class="apple-input">
+            <textarea name="message" rows="4" placeholder="Message" required class="apple-input"></textarea>
+            <button type="submit" class="apple-btn primary">Envoyer le message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="apple-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Portfolio</h4>
+          <a href="#about">À propos</a>
+          <a href="#projects">Projets</a>
+          <a href="#skills">Compétences</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h4>Ressources</h4>
+          <a id="cv-footer" href="#">CV PDF</a>
+          <a href="https://github.com/obraoll" target="_blank">GitHub</a>
+          <a id="linkedin-footer" href="#" target="_blank">LinkedIn</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <a id="mailto-footer" href="#">Email</a>
+          <p>Saint-Cyr-l'École, Île-de-France</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Dawn‑Smith Obraoll. Tous droits réservés.</p>
+        <a href="#home" class="apple-link">Haut de page</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Technologies modernes intégrées -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.16"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="script.js"></script>
+</body>
+</html>

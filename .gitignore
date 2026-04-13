@@ -1,0 +1,35 @@
+# Autre projet local (ne pas versionner dans ce dépôt)
+CascadeProjects/
+
+# Dépendances & build Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# OS & éditeurs
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets & local
+.env
+.env.*
+!.env.example
+
+# Sorties temporaires (inspection xlsx — régénérables)
+tmp/*.txt

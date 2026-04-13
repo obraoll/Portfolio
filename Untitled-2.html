@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio - Daven-smith-Obraoll | Développeur Web</title>
+
+    <!-- Tailwind (Play CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Optional: Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="Untitled-2.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- NAV -->
+    <nav class="glass fixed w-full z-30 top-4 left-0 right-0 mx-auto max-w-6xl rounded-xl border border-slate-200/20 px-4 py-2 shadow-sm">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+                <a href="#" class="d-flex align-items-center gap-2 text-decoration-none">
+                    <div class="rounded-full bg-gradient-to-r from-teal-400 to-cyan-400 text-white d-inline-flex align-items-center justify-content-center" style="width:40px;height:40px;font-weight:700">DO</div>
+                    <div class="d-none d-sm-block">
+                        <div class="fw-bold">Daven-smith-Obraoll</div>
+                        <div class="small text-muted">Développeur Web</div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                <ul class="nav d-none d-md-flex">
+                    <li class="nav-item"><a class="nav-link text-muted" href="projects">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="experiences">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="formations">Formations</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="contact">Contact</a></li>
+                </ul>
+
+                <button id="navToggle" class="btn btn-outline-secondary d-md-none" aria-label="Menu de navigation" title="Menu de navigation">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+
+                <a href="#contact" class="btn btn-primary d-none d-md-inline-flex align-items-center gap-2">
+                    Me contacter
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mt-3 d-md-none" style="display:none">
+            <ul class="list-unstyled mb-0">
+                <li class="py-2"><a class="text-decoration-none text-muted" href="#projects">Projets</a></li>
+                <li class="py-2"><a class="text-decoration-none text-muted" href="#experiences">Expériences</a></li>
+                <li class="py-2"><a class="text-decoration-none text-muted" href="#about">À propos</a></li>
+                <li class="py-2"><a class="text-decoration-none text-muted" href="#formations">Formations</a></li>
+                <li class="py-2"><a class="text-decoration-none text-muted" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="pt-28">
+        <!-- HERO -->
+        <header class="max-w-6xl mx-auto px-6">
+            <section class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6 reveal">
+                    <p class="text-sm text-teal-600 font-semibold flex items-center gap-2">
+                        <span class="rounded-full bg-teal-100 text-teal-700 px-2 py-1">Portfolio</span>
+                        <span class="text-muted small">BTS SIO option SLAM</span>
+                    </p>
+
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+                        Développeur Web<br class="d-none d-md-block"/>Passionné par le développement et l'innovation
+                    </h1>
+
+                    <p class="text-slate-600 max-w-2xl">
+                        Étudiant en BTS SIO option SLAM à l'INSTA, je me passionne pour le développement web, l'analyse de données et le design UX/UI. Fort d'une Licence 2 en Data Science, j'aime explorer la frontière entre technique et créativité, en concevant des projets alliant rigueur, esthétique et innovation.
+                    </p>
+
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary btn-lg" href="projects">Voir mes projets</a>
+                        <a class="btn btn-outline-secondary btn-lg" href="contact">Me contacter</a>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <a class="text-muted" href="#" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1 1.6-.7 2-1.1-.8-.1-1.7-.4-1.7-1.9 0-.4.1-.8.3-1.2-1.7-.2-3.5-.8-3.5-3.8 0-.8.3-1.5.8-2.1-.1-.2-.4-1 .1-2 0 0 .6-.2 2 .8a6.7 6.7 0 013.6 0c1.4-1 2-.8 2-.8.5 1 .2 1.8.1 2 .5.6.8 1.3.8 2.1 0 3-1.8 3.6-3.5 3.8.3.2.6.6.6 1.2v1.8c0 .3.2.6.8.5A12 12 0 0012 .5z"/></svg>
+                        </a>
+                        <a class="text-muted" href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 102.5 6a2.5 2.5 0 002.48-2.5zM3 8h4v12H3V8zm7 0h3.6v1.6h.1c.5-.9 1.8-1.8 3.7-1.8 4 0 4.8 2.6 4.8 6V20h-4v-5.2c0-1.2 0-2.8-1.7-2.8-1.7 0-2 1.3-2 2.6V20h-4V8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <div class="rounded-xl overflow-hidden proj-card shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1400&auto=format&fit=crop&crop=top" alt="Hero" class="w-full h-72 object-cover">
+                    </div>
+                </div>
+            </section>
+        </header>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="max-w-6xl mx-auto px-6 mt-20">
+            <div class="mb-5">
+                <h2 class="h3 mb-2">Mes projets</h2>
+                <p class="text-muted mb-4">Découvrez mes projets personnels et collaboratifs en développement.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 reveal">
+                    <article class="card proj-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1400&auto=format&fit=crop&crop=top" class="card-img-top" alt="E-commerce">
+                        <div class="card-body">
+                            <h5 class="card-title">E-commerce</h5>
+                            <p class="card-text text-muted small">Développement d'un site e-commerce fonctionnel avec gestion complète des produits, panier et commandes. Mise en place d'un système d'authentification : création de compte utilisateur, pages Inscription et Connexion sécurisées. Implémentation des fonctions de panier : ajout, modification, suppression de produits et validation de la commande.</p>
+                            <div class="mt-3 mb-2">
+                                <span class="badge bg-light text-dark me-1">PHP</span>
+                                <span class="badge bg-light text-dark me-1">MySQL</span>
+                                <span class="badge bg-light text-dark me-1">HTML/CSS</span>
+                                <span class="badge bg-light text-dark">JavaScript</span>
+                            </div>
+                            <div class="d-flex gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary d-flex align-items-center gap-2">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1 1.6-.7 2-1.1-.8-.1-1.7-.4-1.7-1.9 0-.4.1-.8.3-1.2-1.7-.2-3.5-.8-3.5-3.8 0-.8.3-1.5.8-2.1-.1-.2-.4-1 .1-2 0 0 .6-.2 2 .8a6.7 6.7 0 013.6 0c1.4-1 2-.8 2-.8.5 1 .2 1.8.1 2 .5.6.8 1.3.8 2.1 0 3-1.8 3.6-3.5 3.8.3.2.6.6.6 1.2v1.8c0 .3.2.6.8.5A12 12 0 0012 .5z"/></svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 reveal">
+                    <article class="card proj-card h-100 border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1400&auto=format&fit=crop&crop=top" class="card-img-top" alt="Gestion de parc automobile">
+                        <div class="card-body">
+                            <h5 class="card-title">Gestion de Base de Données</h5>
+                            <p class="card-text text-muted small">Développement d'une application Windows Forms .NET en C# avec connexion à une base de données MySQL. Mise en place d'un système complet d'authentification : création de compte utilisateur, pages Inscription et Connexion sécurisées. Implémentation de toutes les fonctionnalités CRUD (Create, Read, Update, Delete) : ajout, modification, suppression et consultation des données.</p>
+                            <div class="mt-3 mb-2">
+                                <span class="badge bg-light text-dark me-1">C#</span>
+                                <span class="badge bg-light text-dark me-1">Windows Forms</span>
+                                <span class="badge bg-light text-dark me-1">.NET</span>
+                                <span class="badge bg-light text-dark">MySQL</span>
+                            </div>
+                            <div class="d-flex gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary d-flex align-items-center gap-2">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.6 1.1 1.6 1.1 1 .1 1.6-.7 2-1.1-.8-.1-1.7-.4-1.7-1.9 0-.4.1-.8.3-1.2-1.7-.2-3.5-.8-3.5-3.8 0-.8.3-1.5.8-2.1-.1-.2-.4-1 .1-2 0 0 .6-.2 2 .8a6.7 6.7 0 013.6 0c1.4-1 2-.8 2-.8.5 1 .2 1.8.1 2 .5.6.8 1.3.8 2.1 0 3-1.8 3.6-3.5 3.8.3.2.6.6.6 1.2v1.8c0 .3.2.6.8.5A12 12 0 0012 .5z"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-secondary d-flex align-items-center gap-2">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                                    Télécharger l'application
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCES -->
+        <section id="experiences" class="max-w-6xl mx-auto px-6 mt-20">
+            <div class="mb-5">
+                <h2 class="h3 mb-2">Expériences professionnelles</h2>
+                <p class="text-muted mb-4">Mes expériences en développement web et communication.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 reveal">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h5 class="card-title mb-1">Développeur web</h5>
+                                    <p class="text-muted small mb-0">Association UGOP</p>
+                                    <p class="text-muted small">14 Rue Édouard Robert, 75012 Paris</p>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-3"><strong>Missions principales :</strong></p>
+                            <ul class="text-muted small mb-3">
+                                <li>Analyse des besoins des membres de l'association et définition des objectifs du nouveau site (ergonomie, accessibilité, clarté des contenus)</li>
+                                <li>Rédaction d'un cahier des charges fonctionnel, précisant les rubriques, le parcours utilisateur et les éléments interactifs à intégrer</li>
+                                <li>Conception et développement du site avec le framework Readymag, en travaillant sur la structure des pages, la mise en page et l'optimisation de la navigation</li>
+                                <li>Intégration des contenus multimédias (textes, visuels, vidéos) et création de blocs interactifs : boutons d'action, formulaires, animations légères</li>
+                                <li>Optimisation du design responsive, assurant une expérience fluide sur ordinateur, tablette et mobile</li>
+                                <li>Amélioration du référencement naturel (SEO) et des performances du site (temps de chargement, lisibilité, accessibilité)</li>
+                                <li>Collaboration avec l'équipe de communication pour la validation des maquettes, la cohérence graphique et la mise en ligne finale du site</li>
+                            </ul>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-1">Readymag</span>
+                                <span class="badge bg-light text-dark me-1">UX/UI Design</span>
+                                <span class="badge bg-light text-dark me-1">SEO</span>
+                                <span class="badge bg-light text-dark me-1">Responsive Design</span>
+                                <span class="badge bg-light text-dark">Gestion de contenu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 reveal">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h5 class="card-title mb-1">Chargé de Communication</h5>
+                                    <p class="text-muted small mb-0">GROUP SLANDAY</p>
+                                    <p class="text-muted small">Brazzaville, Congo | Sept. 2022 - Août 2024</p>
+                                </div>
+                            </div>
+                            <ul class="text-muted small mb-3">
+                                <li>Gestion complète des réseaux sociaux (Facebook, Instagram) via Meta Business Suite</li>
+                                <li>Création de supports graphiques : Affiches, visuels et bannières (Photoshop, Illustrator)</li>
+                                <li>Postproduction (Premiere Pro, CapCut)</li>
+                                <li>Planification, rédaction et suivi des contenus pour optimiser l'engagement et la visibilité</li>
+                            </ul>
+                            <div class="mt-3">
+                                <span class="badge bg-light text-dark me-1">Photoshop</span>
+                                <span class="badge bg-light text-dark me-1">Illustrator</span>
+                                <span class="badge bg-light text-dark me-1">Premiere Pro</span>
+                                <span class="badge bg-light text-dark">Meta Business Suite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="max-w-6xl mx-auto px-6 mt-20">
+            <div class="row align-items-center gap-4">
+                <div class="col-12 col-md-6 reveal">
+                    <h3>À propos de moi</h3>
+                    <p class="text-muted">Étudiant en BTS SIO option SLAM à l'INSTA, je me passionne pour le développement web, l'analyse de données et le design UX/UI. Fort d'une Licence 2 en Data Science, j'aime explorer la frontière entre technique et créativité, en concevant des projets alliant rigueur, esthétique et innovation. Curieux et méthodique, je cherche à progresser par la pratique et la collaboration.</p>
+                    <h5 class="mt-4 mb-3">Compétences principales</h5>
+                    <div class="row g-2 mb-3">
+                        <div class="col-12 col-md-6">
+                            <ul class="list-unstyled text-muted small">
+                                <li>• <strong>Back-end :</strong> Python, PHP</li>
+                                <li>• <strong>Front-end :</strong> HTML, CSS, JavaScript, Figma</li>
+                                <li>• <strong>Bases de données :</strong> SQL, MySQL</li>
+                                <li>• <strong>Frameworks :</strong> Bootstrap, .NET</li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <ul class="list-unstyled text-muted small">
+                                <li>• <strong>CMS :</strong> WordPress, ReadyMag</li>
+                                <li>• <strong>Analyse :</strong> R, Business Intelligence</li>
+                                <li>• <strong>Graphisme :</strong> Photoshop, Illustrator, Canva</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <p class="text-muted small mb-2"><strong>Environnements :</strong> Visual Studio Code, VMware, VirtualBox</p>
+                        <p class="text-muted small mb-2"><strong>OS :</strong> Microsoft Windows, Linux</p>
+                        <p class="text-muted small"><strong>Autres :</strong> SEO, Responsive Design, Motion Design (Premiere Pro, After Effects)</p>
+                    </div>
+                    <a href="#contact" class="btn btn-outline-primary mt-3">Travailler avec moi</a>
+                </div>
+                <div class="col-12 col-md-5 reveal">
+                    <div class="rounded-xl overflow-hidden shadow-sm border">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop&crop=top" alt="About" class="w-100 object-cover" style="height:320px; object-fit:cover;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMATIONS -->
+        <section id="formations" class="max-w-6xl mx-auto px-6 mt-20">
+            <div class="mb-5">
+                <h2 class="h3 mb-2">Diplômes et formations</h2>
+                <p class="text-muted mb-4">Mon parcours académique et professionnel.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="rounded-circle bg-teal-100 text-teal-700 d-flex align-items-center justify-content-center" style="width:50px;height:50px;font-size:24px;">🎓</div>
+                                <div>
+                                    <h5 class="card-title mb-0">BTS SIO - Option SLAM</h5>
+                                    <p class="text-muted small mb-0">INSTA - Paris 5e (75005)</p>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-0"><strong>Depuis octobre 2024</strong></p>
+                            <p class="text-muted small mt-2">Formation niveau BAC+2 en Services Informatiques aux Organisations, spécialisation Solutions Logicielles et Applications Métiers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="rounded-circle bg-blue-100 text-blue-700 d-flex align-items-center justify-content-center" style="width:50px;height:50px;font-size:24px;">📊</div>
+                                <div>
+                                    <h5 class="card-title mb-0">Licence 2 Data Science</h5>
+                                    <p class="text-muted small mb-0">ECES - Brazzaville, République du Congo</p>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-0"><strong>D'octobre 2022 à juillet 2024</strong></p>
+                            <p class="text-muted small mt-2">Formation en science des données, analyse statistique, machine learning et traitement de données.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="rounded-circle bg-purple-100 text-purple-700 d-flex align-items-center justify-content-center" style="width:50px;height:50px;font-size:24px;">⚡</div>
+                                <div>
+                                    <h5 class="card-title mb-0">Baccalauréat Technique F2</h5>
+                                    <p class="text-muted small mb-0">Électronique - ECES</p>
+                                </div>
+                            </div>
+                            <p class="text-muted small mb-0"><strong>D'octobre 2019 à août 2022</strong></p>
+                            <p class="text-muted small mt-2">Baccalauréat Technique spécialisé en Électronique, Brazzaville, République du Congo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="max-w-6xl mx-auto px-6 mt-20 mb-24">
+            <div class="row">
+                <div class="col-12 col-md-6 reveal">
+                    <h3>Me contacter</h3>
+                    <p class="text-muted">À la recherche d'une alternance (3 jours entreprise / 2 jours école). Disponible pour des opportunités de collaboration. Envoyez un message et je vous répondrai dans les plus brefs délais.</p>
+
+                    <form id="contactForm" class="mt-4">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Nom</label>
+                            <input type="text" id="contactName" class="form-control" required placeholder="Votre nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email</label>
+                            <input type="email" id="contactEmail" class="form-control" required placeholder="votre.email@exemple.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea id="contactMessage" class="form-control" rows="5" required placeholder="Votre message"></textarea>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                            <button type="reset" class="btn btn-outline-secondary">Réinitialiser</button>
+                        </div>
+                        <div id="formAlert" class="mt-3" style="display:none"></div>
+                    </form>
+                </div>
+
+                <div class="col-12 col-md-5 offset-md-1 reveal">
+                    <div class="p-4 rounded-xl glass border">
+                        <h5 class="mb-2">Informations de contact</h5>
+                        <p class="text-muted small mb-1">Email</p>
+                        <p class="mb-3"><a href="mailto:smithdawnmaleka@gmail.com" class="text-decoration-none">smithdawnmaleka@gmail.com</a></p>
+
+                        <p class="text-muted small mb-1">Téléphone</p>
+                        <p class="mb-3"><a href="tel:0663977723" class="text-decoration-none">06 63 97 77 23</a></p>
+
+                        <p class="text-muted small mb-1">Localisation</p>
+                        <p class="mb-3">Saint-Cyr-l'École (78210), Île-de-France</p>
+
+                        <p class="text-muted small mb-1">Statut</p>
+                        <p class="mb-0">À la recherche d'une alternance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-top py-4 bg-white">
+        <div class="max-w-6xl mx-auto px-6 d-flex justify-content-between align-items-center">
+            <div class="text-muted small">© <span id="year"></span> Daven-smith-Obraoll. Tous droits réservés.</div>
+            <div class="d-flex gap-3">
+                <a class="text-muted small" href="mailto:smithdawnmaleka@gmail.com">Email</a>
+                <a class="text-muted small" href="tel:0663977723">Téléphone</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Untitled-2.js"></script>
+</body>
+</html>

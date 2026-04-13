@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes Projets | MALEKA Dawn-smith</title>
+<meta name="description" content="Projets de MALEKA Dawn-smith — E-commerce PHP/MySQL, application de gestion BDD .NET C#, et autres réalisations en développement web.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu</a>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">MD</div>
+    MALEKA Dawn-smith
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html" class="active">Projets</a></li>
+    <li><a href="experiences.html">Expériences</a></li>
+    <li><a href="a-propos.html">À propos</a></li>
+    <li><a href="formations.html">Formations</a></li>
+    <li><a href="veille-technologique.html">Veille</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="projets.html" class="nav-btn-ghost">Voir les projets</a>
+    <a href="contact.html" class="nav-btn-primary">✦ Me contacter</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <h1>Mes <span class="blue">Projets</span></h1>
+  <p class="hero-sub">E-commerce, gestion BDD et développement web — découvrez mes réalisations.</p>
+</section>
+
+<section class="features" id="main">
+  <div class="section-wrap">
+    <div class="work-header reveal">
+      <span class="section-eyebrow">Portfolio</span>
+      <h2 class="section-title">Projets <span class="blue">sélectionnés.</span></h2>
+      <p class="section-sub" style="margin:10px auto 0">Technologies utilisées et liens vers le code.</p>
+    </div>
+    <div class="work-grid">
+      <div class="work-card reveal d1" style="cursor:default">
+        <div class="work-thumb"><div class="work-thumb-inner wt1">🛒</div></div>
+        <div class="work-info">
+          <div class="work-tags"><span class="work-tag">Web</span><span class="work-tag">PHP</span><span class="work-tag">MySQL</span></div>
+          <h3>E-commerce — BTS SIO (SLAM)</h3>
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.6;margin-top:8px">Mise en place d'un système d'authentification : création de compte utilisateur, pages Inscription et Connexion sécurisées. Développement en PHP/SQL avec intégration Front-end dynamique et responsive.</p>
+          <a href="https://github.com/obraoll/Projet-Laravel" target="_blank" rel="noopener noreferrer" class="feat-link" style="margin-top:12px">Voir sur GitHub →</a>
+        </div>
+      </div>
+      <div class="work-card reveal d2" style="cursor:default">
+        <div class="work-thumb"><div class="work-thumb-inner wt2">📊</div></div>
+        <div class="work-info">
+          <div class="work-tags"><span class="work-tag">Desktop</span><span class="work-tag">.NET</span><span class="work-tag">C#</span></div>
+          <h3>Gestion de Parc Automobile — BTS SIO (SLAM)</h3>
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.6;margin-top:8px">Développement d'une application Windows Forms .NET en C# avec connexion à une base de données MySQL. Mise en place d'un système complet d'authentification (Inscription, Connexion). Implémentation de toutes les fonctionnalités CRUD (Create, Read, Update, Delete).</p>
+          <a href="https://github.com/obraoll/Fleet_Manager" target="_blank" rel="noopener noreferrer" class="feat-link" style="margin-top:12px">Voir sur GitHub →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <div class="footer-logo">MD</div>
+    <span class="footer-brand">MALEKA Dawn-smith</span>
+  </div>
+  <ul class="footer-links">
+    <li><a href="https://github.com/obraoll" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    <li><a href="mailto:smithdawnmaleka@gmail.com">Email</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© <span id="year"></span> MALEKA Dawn-smith. Tous droits réservés.</div>
+</footer>
+
+<script>
+  (function() {
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+    var t = document.getElementById('navToggle');
+    var n = document.getElementById('nav');
+    if (t && n) t.addEventListener('click', function() { n.classList.toggle('nav-open'); });
+    var els = document.querySelectorAll('.reveal');
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    els.forEach(function(el) { obs.observe(el); });
+  })();
+</script>
+</body>
+</html>
